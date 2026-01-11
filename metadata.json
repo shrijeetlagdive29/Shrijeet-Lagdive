@@ -1,0 +1,5 @@
+{
+  "name": "NexoMarket AI",
+  "description": "An advanced AI-powered stock market prediction and analysis tool using Google Gemini's reasoning and search capabilities.",
+  "requestFramePermissions": []
+}
